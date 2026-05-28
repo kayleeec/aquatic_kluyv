@@ -1,0 +1,7 @@
+seqfile = ../OG0002912.pal2nal 
+ treefile = ../marnode.nw 
+ outfile = OG0002912.branchM2_aqua.out  
+ verbose = 1 
+ seqtype = 1 
+ model = 2 
+ NSsites = 0

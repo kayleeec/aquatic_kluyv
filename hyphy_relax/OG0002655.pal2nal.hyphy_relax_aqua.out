@@ -1,0 +1,411 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM / UCSD viral evolution g",
+   "citation":"RELAX: Detecting Relaxed Selection in a Phylogenetic Framework (2015). Mol Biol Evol 32 (3): 820-832",
+   "contact":"spond@temple.edu",
+   "info":"RELAX (a random effects test of selection relaxation) uses a random effects branch-site model framework to test whether a set of 'Test' branches evolves under relaxed selection relative to a set of 'Reference' branches (R), as measured by the relaxation parameter (K).\n                                                Version 2.1 adds a check for stability in K estimates to try to mitigate convergence problems. \n                                                Version 3 provides support for >2 branch sets.\n                                                Version 3.1 adds LHC + Nedler-Mead initial fit phase and keyword support.\n                                                Version 3.1.1 adds some bug fixes for better convergence.\n                                                Version 4.0 adds support for synonymous rate variation.\n                                                Version 4.1 adds further support for multiple hit models",
+   "requirements":"in-frame codon alignment and a phylogenetic tree, with at least two groups of branches defined using the {} notation (one group can be defined as all unlabeled branches)",
+   "version":"3.1.1"
+  },
+ "branch attributes":{
+   "0":{
+     "Node11":{
+       "MG94xREV with separate rates for branch sets":0.2544707468251858,
+       "Nucleotide GTR":0.08272891363975854,
+       "RELAX alternative":0.2353380145079824,
+       "RELAX null":0.2300239487669479
+      },
+     "Node12":{
+       "MG94xREV with separate rates for branch sets":0.07428913659340261,
+       "Nucleotide GTR":0.03719027113993499,
+       "RELAX alternative":0.04305869427499225,
+       "RELAX null":0.0437132877662176
+      },
+     "Node16":{
+       "MG94xREV with separate rates for branch sets":0.8504298513673284,
+       "Nucleotide GTR":0.1433100887909993,
+       "RELAX alternative":1.471769566400503,
+       "RELAX null":1.467629228917776
+      },
+     "Node19":{
+       "MG94xREV with separate rates for branch sets":0.4368573604764166,
+       "Nucleotide GTR":0.122650163046994,
+       "RELAX alternative":0.6105258172115866,
+       "RELAX null":0.6142886321785014
+      },
+     "Node2":{
+       "MG94xREV with separate rates for branch sets":0.05845590767178213,
+       "Nucleotide GTR":0.01496462474965433,
+       "RELAX alternative":0,
+       "RELAX null":0
+      },
+     "Node3":{
+       "MG94xREV with separate rates for branch sets":0.1521409491348335,
+       "Nucleotide GTR":0.0490927179302075,
+       "RELAX alternative":0.08834909990390119,
+       "RELAX null":0.08806596216590981
+      },
+     "Node4":{
+       "MG94xREV with separate rates for branch sets":0.5601906506189485,
+       "Nucleotide GTR":0.1274772460461076,
+       "RELAX alternative":0.4729534423607339,
+       "RELAX null":0.5742994456319908
+      },
+     "Node6":{
+       "MG94xREV with separate rates for branch sets":0.1392851538168187,
+       "Nucleotide GTR":0.07085453146759894,
+       "RELAX alternative":0.1857037359222915,
+       "RELAX null":0.1891540821382321
+      },
+     "Node9":{
+       "MG94xREV with separate rates for branch sets":0.1200399929858772,
+       "Nucleotide GTR":0.04069849246443193,
+       "RELAX alternative":0.07484193518679053,
+       "RELAX null":0.07165939522181511
+      },
+     "ecymb":{
+       "MG94xREV with separate rates for branch sets":0.4733747578616475,
+       "Nucleotide GTR":0.1910399857045638,
+       "RELAX alternative":0.5926670307583091,
+       "RELAX null":0.5876334231823712,
+       "original name":"ecymb"
+      },
+     "egoss":{
+       "MG94xREV with separate rates for branch sets":0.7797914543623724,
+       "Nucleotide GTR":0.2102635957784683,
+       "RELAX alternative":1.265583396417294,
+       "RELAX null":1.246623545298118,
+       "original name":"egoss"
+      },
+     "kaest":{
+       "MG94xREV with separate rates for branch sets":0.05256964654756899,
+       "Nucleotide GTR":0.02461269066915334,
+       "RELAX alternative":0.05423276806658615,
+       "RELAX null":0.05470506754001615,
+       "original name":"kaest"
+      },
+     "kdob":{
+       "MG94xREV with separate rates for branch sets":0.2310017846267501,
+       "Nucleotide GTR":0.08449663609507568,
+       "RELAX alternative":0.2060530157922555,
+       "RELAX null":0.2085453077669067,
+       "original name":"kdob"
+      },
+     "klact":{
+       "MG94xREV with separate rates for branch sets":0.1541299003043046,
+       "Nucleotide GTR":0.1323672705679828,
+       "RELAX alternative":0.1972669660551113,
+       "RELAX null":0.1974976482490771,
+       "original name":"klact"
+      },
+     "kmarx":{
+       "MG94xREV with separate rates for branch sets":0.4241084383055074,
+       "Nucleotide GTR":0.1835020341992686,
+       "RELAX alternative":0.5245833880362752,
+       "RELAX null":0.5228802986611131,
+       "original name":"kmarx"
+      },
+     "knon":{
+       "MG94xREV with separate rates for branch sets":0.2062291594576185,
+       "Nucleotide GTR":0.1297802265368965,
+       "RELAX alternative":0.1575553816709852,
+       "RELAX null":0.1546635329963712,
+       "original name":"knon"
+      },
+     "ksiam":{
+       "MG94xREV with separate rates for branch sets":0.01814637860902954,
+       "Nucleotide GTR":0.03397077911100909,
+       "RELAX alternative":0.01687258885682396,
+       "RELAX null":0.01663075251493706,
+       "original name":"ksiam"
+      },
+     "kwic":{
+       "MG94xREV with separate rates for branch sets":0.6135988336348345,
+       "Nucleotide GTR":0.1927809962266933,
+       "RELAX alternative":0.8784607372866142,
+       "RELAX null":0.865599010961596,
+       "original name":"kwic"
+      },
+     "lnoth":{
+       "MG94xREV with separate rates for branch sets":0.3592197419433889,
+       "Nucleotide GTR":0.1273962044114352,
+       "RELAX alternative":0.3855159554094216,
+       "RELAX null":0.3883743156526014,
+       "original name":"lnoth"
+      },
+     "lther":{
+       "MG94xREV with separate rates for branch sets":0.4796655491914275,
+       "Nucleotide GTR":0.1848159192924222,
+       "RELAX alternative":0.5896871120479632,
+       "RELAX null":0.5847024402476007,
+       "original name":"lther"
+      },
+     "scer":{
+       "MG94xREV with separate rates for branch sets":0.9206312393929142,
+       "Nucleotide GTR":0.209236231943807,
+       "RELAX alternative":1.699781001102284,
+       "RELAX null":1.68138247877554,
+       "original name":"scer"
+      }
+    },
+   "attributes":{
+     "MG94xREV with separate rates for branch sets":{
+       "attribute type":"branch length",
+       "display order":1
+      },
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "RELAX alternative":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "RELAX null":{
+       "attribute type":"branch length",
+       "display order":3
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131] 
+      ],
+     "name":"relax.filter.default"
+    }
+  },
+ "fits":{
+   "MG94xREV with separate rates for branch sets":{
+     "AIC-c":6136.8781414881,
+     "Equilibrium frequencies":      [
+[0.03317953914845512],
+      [0.03576299715208396],
+      [0.02643405995930434],
+      [0.03062331076980798],
+      [0.01366438890366357],
+      [0.01472833903027376],
+      [0.01088638615414626],
+      [0.01261165280217247],
+      [0.01176287801653442],
+      [0.0126787708269064],
+      [0.009371456950978525],
+      [0.01085663870845079],
+      [0.02636790109368824],
+      [0.02842098461647595],
+      [0.02100724411490252],
+      [0.024336457053448],
+      [0.02362841444568189],
+      [0.02546819335700528],
+      [0.01882470161522813],
+      [0.02180802678814867],
+      [0.009730932148217398],
+      [0.0104886115851921],
+      [0.007752610508391515],
+      [0.008981238645945792],
+      [0.008376793770555342],
+      [0.009029035949521745],
+      [0.006673771682205452],
+      [0.007731426218505867],
+      [0.01877758736541775],
+      [0.0202396663940316],
+      [0.01496005921262592],
+      [0.01733091863710174],
+      [0.02718957330728734],
+      [0.02930663468242205],
+      [0.02166186841405237],
+      [0.02509482574070966],
+      [0.01119753056644679],
+      [0.01206940373603277],
+      [0.008921045981537678],
+      [0.01033484693251655],
+      [0.009639303086888503],
+      [0.0103898480115122],
+      [0.007679609853067599],
+      [0.008896668899269513],
+      [0.02160765333533933],
+      [0.02329008975192287],
+      [0.01721476604272899],
+      [0.01994294978401421],
+      [0.02605110891465576],
+      [0.02230716851831673],
+      [0.009953653550561272],
+      [0.01072867474104527],
+      [0.007930052120146164],
+      [0.009186801076712148],
+      [0.009235692364124236],
+      [0.006826520850049143],
+      [0.007908382964609504],
+      [0.01920736845185011],
+      [0.02070291151932791],
+      [0.01530246478243496],
+      [0.01772758839534992] 
+      ],
+     "Log Likelihood":-3030.529627018306,
+     "Rate Distributions":{
+       "non-synonymous/synonymous rate ratio for *Reference*":        [
+[0.03012312301373845, 1] 
+        ],
+       "non-synonymous/synonymous rate ratio for *Test*":        [
+[0.0214217489902183, 1] 
+        ]
+      },
+     "display order":1,
+     "estimated parameters":37
+    },
+   "Nucleotide GTR":{
+     "AIC-c":7282.21467444755,
+     "Equilibrium frequencies":      [
+[0.3114478114478115],
+      [0.23253367003367],
+      [0.2009680134680135],
+      [0.255050505050505] 
+      ],
+     "Log Likelihood":-3611.923093259353,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.5492862502428881,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.4193370135595389,
+       "Substitution rate from nucleotide C to nucleotide G":0.5141497284464395,
+       "Substitution rate from nucleotide C to nucleotide T":1.65352114704341,
+       "Substitution rate from nucleotide G to nucleotide T":0.2793474033765691
+      },
+     "display order":0,
+     "estimated parameters":29
+    },
+   "RELAX alternative":{
+     "AIC-c":6069.34900448178,
+     "Log Likelihood":-2992.55777072338,
+     "Rate Distributions":{
+       "Reference":{
+         "0":{
+           "omega":0.00353106916134067,
+           "proportion":0.8363056718427259
+          },
+         "1":{
+           "omega":0.1646519340448335,
+           "proportion":0.1549569648358665
+          },
+         "2":{
+           "omega":5.01378540605293,
+           "proportion":0.008737363321407654
+          }
+        },
+       "Test":{
+         "0":{
+           "omega":0.006190582921772061,
+           "proportion":0.8363056718427259
+          },
+         "1":{
+           "omega":0.1970007832578121,
+           "proportion":0.1549569648358665
+          },
+         "2":{
+           "omega":4.271145519340565,
+           "proportion":0.008737363321407654
+          }
+        }
+      },
+     "display order":2,
+     "estimated parameters":41
+    },
+   "RELAX null":{
+     "AIC-c":6067.287020742274,
+     "Log Likelihood":-2992.580645821558,
+     "Rate Distributions":{
+       "Reference":{
+         "0":{
+           "omega":0.003629829115398456,
+           "proportion":0.8371011127457966
+          },
+         "1":{
+           "omega":0.1678204222005562,
+           "proportion":0.1543575414936595
+          },
+         "2":{
+           "omega":5.283047337882946,
+           "proportion":0.008541345760543908
+          }
+        },
+       "Test":{
+         "0":{
+           "omega":0.003629829115398456,
+           "proportion":0.8371011127457966
+          },
+         "1":{
+           "omega":0.1678204222005562,
+           "proportion":0.1543575414936595
+          },
+         "2":{
+           "omega":5.283047337882946,
+           "proportion":0.008541345760543908
+          }
+        }
+      },
+     "display order":3,
+     "estimated parameters":40
+    }
+  },
+ "input":{
+   "file name":"/auto/sahara/namib/home/kayleeec/paml/kluyv_w_outgroups/OG0002655.pal2nal",
+   "number of sequences":12,
+   "number of sites":132,
+   "partition count":1,
+   "trees":{
+     "0":"((((knon,(kaest,ksiam)Node6)Node4,(kwic,((kdob,klact)Node12,kmarx)Node11)Node9)Node3,(ecymb,egoss)Node16)Node2,(lther,lnoth)Node19,scer)"
+    }
+  },
+ "runtime":"2.5.48",
+ "test results":{
+   "LRT":0.04575019635649369,
+   "p-value":0.8306305339279275,
+   "relaxation or intensification parameter":0.9005644385662832
+  },
+ "tested":{
+   "0":{
+     "Node11":"Reference",
+     "Node12":"Reference",
+     "Node16":"Reference",
+     "Node19":"Reference",
+     "Node2":"Reference",
+     "Node3":"Reference",
+     "Node4":"Test",
+     "Node6":"Reference",
+     "Node9":"Reference",
+     "ecymb":"Reference",
+     "egoss":"Reference",
+     "kaest":"Reference",
+     "kdob":"Reference",
+     "klact":"Reference",
+     "kmarx":"Reference",
+     "knon":"Reference",
+     "ksiam":"Reference",
+     "kwic":"Reference",
+     "lnoth":"Reference",
+     "lther":"Reference",
+     "scer":"Reference"
+    }
+  },
+ "timers":{
+   "Overall":{
+     "order":0,
+     "timer":68
+    },
+   "Preliminary model fitting":{
+     "order":1,
+     "timer":14
+    },
+   "RELAX alternative model fitting":{
+     "order":3,
+     "timer":52
+    },
+   "RELAX null model fitting":{
+     "order":4,
+     "timer":2
+    }
+  }
+}

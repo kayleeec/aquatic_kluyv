@@ -1,0 +1,577 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM / UCSD viral evolution group",
+   "citation":"Less Is More: An Adaptive Branch-Site Random Effects Model for Efficient Detection of Episodic Diversifying Selection (2015). Mol Biol Evol 32 (5): 1342-1353. v2.2 adds support for multiple-hit models. v2.3 adds support for SRV",
+   "contact":"spond@temple.edu",
+   "info":"aBSREL (Adaptive branch-site random effects likelihood)\n                            uses an adaptive random effects branch-site model framework\n                            to test whether each branch has evolved under positive selection,\n                            using a procedure which infers an optimal number of rate categories per branch.",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"2.3"
+  },
+ "branch attributes":{
+   "0":{
+     "Node11":{
+       "Baseline MG94xREV":0.09878538432285815,
+       "Baseline MG94xREV omega ratio":0.4007844113441156,
+       "Corrected P-value":null,
+       "Full adaptive model":0.09150332410454309,
+       "Full adaptive model (non-synonymous subs/site)":0.08055251161111843,
+       "Full adaptive model (synonymous subs/site)":0.01095081249342469,
+       "LRT":null,
+       "Nucleotide GTR":0.1267200724953725,
+       "Rate Distributions":        [
+[0, 0.8543761495859475],
+        [17.40921677115736, 0.1456238504140525] 
+        ],
+       "Rate classes":2,
+       "Uncorrected P-value":null
+      },
+     "Node12":{
+       "Baseline MG94xREV":0.1315246353133394,
+       "Baseline MG94xREV omega ratio":0.004152611888617689,
+       "Corrected P-value":null,
+       "Full adaptive model":0.004522723239147117,
+       "Full adaptive model (non-synonymous subs/site)":1e-10,
+       "Full adaptive model (synonymous subs/site)":0.004522723239147117,
+       "LRT":null,
+       "Nucleotide GTR":0.02557364720679566,
+       "Rate Distributions":        [
+[0, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node16":{
+       "Baseline MG94xREV":0.01845173582411623,
+       "Baseline MG94xREV omega ratio":10000000000,
+       "Corrected P-value":null,
+       "Full adaptive model":0.01823436281779541,
+       "Full adaptive model (non-synonymous subs/site)":0.01823436281779541,
+       "Full adaptive model (synonymous subs/site)":1e-10,
+       "LRT":null,
+       "Nucleotide GTR":0.06526920610825664,
+       "Rate Distributions":        [
+[10000000000, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node19":{
+       "Baseline MG94xREV":0.3090150700410103,
+       "Baseline MG94xREV omega ratio":0.05975044953976598,
+       "Corrected P-value":null,
+       "Full adaptive model":0.332723961826679,
+       "Full adaptive model (non-synonymous subs/site)":0.04177012195280547,
+       "Full adaptive model (synonymous subs/site)":0.2909538398738734,
+       "LRT":null,
+       "Nucleotide GTR":0.08714228994593037,
+       "Rate Distributions":        [
+[0.04947896990654336, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node2":{
+       "Baseline MG94xREV":0.06005761583454557,
+       "Baseline MG94xREV omega ratio":10000000000,
+       "Corrected P-value":null,
+       "Full adaptive model":0.05785960707742622,
+       "Full adaptive model (non-synonymous subs/site)":0.05785960707742622,
+       "Full adaptive model (synonymous subs/site)":1e-10,
+       "LRT":null,
+       "Nucleotide GTR":0.08666637459310596,
+       "Rate Distributions":        [
+[10000000000, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node3":{
+       "Baseline MG94xREV":1294.34728243002,
+       "Baseline MG94xREV omega ratio":3.686903917515475e-05,
+       "Corrected P-value":null,
+       "Full adaptive model":1067.979047615637,
+       "Full adaptive model (non-synonymous subs/site)":0.130147983936204,
+       "Full adaptive model (synonymous subs/site)":1067.848899631701,
+       "LRT":null,
+       "Nucleotide GTR":0.2722668350731212,
+       "Rate Distributions":        [
+[4.200554657054734e-05, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node4":{
+       "Baseline MG94xREV":0,
+       "Baseline MG94xREV omega ratio":1,
+       "Corrected P-value":null,
+       "Full adaptive model":0.0003554350830755394,
+       "Full adaptive model (non-synonymous subs/site)":9.813844582077385e-05,
+       "Full adaptive model (synonymous subs/site)":0.0002572966372547656,
+       "LRT":null,
+       "Nucleotide GTR":0.07048144589862818,
+       "Rate Distributions":        [
+[0.1314571054178038, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node6":{
+       "Baseline MG94xREV":0,
+       "Baseline MG94xREV omega ratio":1,
+       "Corrected P-value":null,
+       "Full adaptive model":0,
+       "Full adaptive model (non-synonymous subs/site)":1e-10,
+       "Full adaptive model (synonymous subs/site)":1e-10,
+       "LRT":null,
+       "Nucleotide GTR":0.06454278983773611,
+       "Rate Distributions":        [
+[1, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null
+      },
+     "Node9":{
+       "Baseline MG94xREV":0.3704336722058688,
+       "Baseline MG94xREV omega ratio":0.001866179776935441,
+       "Corrected P-value":1,
+       "Full adaptive model":0.4428948747273476,
+       "Full adaptive model (non-synonymous subs/site)":0.002520080947438041,
+       "Full adaptive model (synonymous subs/site)":0.4403747937799095,
+       "LRT":0,
+       "Nucleotide GTR":0.01993589336947904,
+       "Rate Distributions":        [
+[0.001972291203015047, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":1
+      },
+     "ecymb":{
+       "Baseline MG94xREV":0.8446578441468277,
+       "Baseline MG94xREV omega ratio":0.01743489159452221,
+       "Corrected P-value":null,
+       "Full adaptive model":1.435505864984389,
+       "Full adaptive model (non-synonymous subs/site)":0.03992947869129185,
+       "Full adaptive model (synonymous subs/site)":1.395576386293097,
+       "LRT":null,
+       "Nucleotide GTR":0.2262807681084329,
+       "Rate Distributions":        [
+[0.009860956143676811, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"ecymb"
+      },
+     "egoss":{
+       "Baseline MG94xREV":0.5928099437215992,
+       "Baseline MG94xREV omega ratio":0.02668981407254539,
+       "Corrected P-value":null,
+       "Full adaptive model":0.5363055535090555,
+       "Full adaptive model (non-synonymous subs/site)":0.03775508716994565,
+       "Full adaptive model (synonymous subs/site)":0.4985504663391096,
+       "LRT":null,
+       "Nucleotide GTR":0.1967196687018504,
+       "Rate Distributions":        [
+[0.02610029103261157, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"egoss"
+      },
+     "kaest":{
+       "Baseline MG94xREV":0.05837996311067382,
+       "Baseline MG94xREV omega ratio":0.05485454005332244,
+       "Corrected P-value":null,
+       "Full adaptive model":0.05921511146622854,
+       "Full adaptive model (non-synonymous subs/site)":0.00752018327693306,
+       "Full adaptive model (synonymous subs/site)":0.05169492818929549,
+       "LRT":null,
+       "Nucleotide GTR":0.04506455732969764,
+       "Rate Distributions":        [
+[0.05013713209780096, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"kaest"
+      },
+     "kdob":{
+       "Baseline MG94xREV":0.02776951852792555,
+       "Baseline MG94xREV omega ratio":10000000000,
+       "Corrected P-value":null,
+       "Full adaptive model":0.1522374268153174,
+       "Full adaptive model (non-synonymous subs/site)":0.02836409248354737,
+       "Full adaptive model (synonymous subs/site)":0.12387333433177,
+       "LRT":null,
+       "Nucleotide GTR":0.1308319271986252,
+       "Rate Distributions":        [
+[0.07891690862235866, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"kdob"
+      },
+     "klact":{
+       "Baseline MG94xREV":0.3799428364245894,
+       "Baseline MG94xREV omega ratio":0.004808302733302062,
+       "Corrected P-value":null,
+       "Full adaptive model":0.3165301497447123,
+       "Full adaptive model (non-synonymous subs/site)":0.003938803744805578,
+       "Full adaptive model (synonymous subs/site)":0.3125913459999067,
+       "LRT":null,
+       "Nucleotide GTR":0.1140636870165696,
+       "Rate Distributions":        [
+[0.004342765620891957, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"klact"
+      },
+     "kmarx":{
+       "Baseline MG94xREV":0.7327881617118126,
+       "Baseline MG94xREV omega ratio":0.01876400405035217,
+       "Corrected P-value":null,
+       "Full adaptive model":0.9732077718096438,
+       "Full adaptive model (non-synonymous subs/site)":0.03739793108655388,
+       "Full adaptive model (synonymous subs/site)":0.9358098407230887,
+       "LRT":null,
+       "Nucleotide GTR":0.2038206842551296,
+       "Rate Distributions":        [
+[0.01377333049700163, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"kmarx"
+      },
+     "knon":{
+       "Baseline MG94xREV":0.3507211872497512,
+       "Baseline MG94xREV omega ratio":0.04719300540884486,
+       "Corrected P-value":null,
+       "Full adaptive model":2.317627310195888,
+       "Full adaptive model (non-synonymous subs/site)":1.996091406134597,
+       "Full adaptive model (synonymous subs/site)":0.3215359040612907,
+       "LRT":null,
+       "Nucleotide GTR":0.166726973433403,
+       "Rate Distributions":        [
+[0.02969451137029295, 0.05642623077172455],
+        [0.02972223700431898, 0.924008322791777],
+        [107.8660717997346, 0.01956544643649842] 
+        ],
+       "Rate classes":3,
+       "Uncorrected P-value":null,
+       "original name":"knon"
+      },
+     "ksiam":{
+       "Baseline MG94xREV":0,
+       "Baseline MG94xREV omega ratio":1,
+       "Corrected P-value":null,
+       "Full adaptive model":0,
+       "Full adaptive model (non-synonymous subs/site)":1e-10,
+       "Full adaptive model (synonymous subs/site)":1e-10,
+       "LRT":null,
+       "Nucleotide GTR":0.01100913782976801,
+       "Rate Distributions":        [
+[1, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"ksiam"
+      },
+     "kwic":{
+       "Baseline MG94xREV":0.4631948010485183,
+       "Baseline MG94xREV omega ratio":0.02449548892985419,
+       "Corrected P-value":null,
+       "Full adaptive model":0.553431474932887,
+       "Full adaptive model (non-synonymous subs/site)":0.02773141540529934,
+       "Full adaptive model (synonymous subs/site)":0.5257000595275875,
+       "LRT":null,
+       "Nucleotide GTR":0.1740119160178336,
+       "Rate Distributions":        [
+[0.01818080085429319, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"kwic"
+      },
+     "lnoth":{
+       "Baseline MG94xREV":0.7284300575100691,
+       "Baseline MG94xREV omega ratio":0.0231056728810641,
+       "Corrected P-value":null,
+       "Full adaptive model":1.138779667365839,
+       "Full adaptive model (non-synonymous subs/site)":0.03393986985525126,
+       "Full adaptive model (synonymous subs/site)":1.104839797510588,
+       "LRT":null,
+       "Nucleotide GTR":0.2101600650514255,
+       "Rate Distributions":        [
+[0.01058741319318949, 1] 
+        ],
+       "Rate classes":1,
+       "Uncorrected P-value":null,
+       "original name":"lnoth"
+      },
+     "lther":{
+       "Baseline MG94xREV":0.05646442075506364,
+       "Baseline MG94xREV omega ratio":0.1390490316546088,
+       "Corrected P-value":null,
+       "Full adaptive model":0.06251601998667662,
+       "Full adaptive model (non-synonymous subs/site)":0.05137501422861342,
+       "Full adaptive model (synonymous subs/site)":0.01114100575806329,
+       "LRT":null,
+       "Nucleotide GTR":0.1200079039189019,
+       "Rate Distributions":        [
+[0.1821271680971501, 0.9642118756298828],
+        [39.50174276648563, 0.03578812437011725] 
+        ],
+       "Rate classes":2,
+       "Uncorrected P-value":null,
+       "original name":"lther"
+      },
+     "scer":{
+       "Baseline MG94xREV":1.622565838636407,
+       "Baseline MG94xREV omega ratio":0.02996995118214696,
+       "Corrected P-value":null,
+       "Full adaptive model":2.054206536063318,
+       "Full adaptive model (non-synonymous subs/site)":0.2081487381291283,
+       "Full adaptive model (synonymous subs/site)":1.84605779793419,
+       "LRT":null,
+       "Nucleotide GTR":0.3921297368628547,
+       "Rate Distributions":        [
+[0, 0.7001350654193349],
+        [0.1295930777672969, 0.2998649345806651] 
+        ],
+       "Rate classes":2,
+       "Uncorrected P-value":null,
+       "original name":"scer"
+      }
+    },
+   "attributes":{
+     "Baseline MG94xREV":{
+       "attribute type":"branch length",
+       "display order":1
+      },
+     "Baseline MG94xREV omega ratio":{
+       "attribute type":"branch label",
+       "display order":1
+      },
+     "Corrected P-value":{
+       "attribute type":"branch label",
+       "display order":6
+      },
+     "Full adaptive model":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "Full adaptive model (non-synonymous subs/site)":{
+       "attribute type":"branch label",
+       "display order":10
+      },
+     "Full adaptive model (synonymous subs/site)":{
+       "attribute type":"branch label",
+       "display order":9
+      },
+     "LRT":{
+       "attribute type":"branch label",
+       "display order":4
+      },
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "Rate Distributions":{
+       "attribute type":"branch label",
+       "display order":3
+      },
+     "Rate classes":{
+       "attribute type":"branch label",
+       "display order":2
+      },
+     "Uncorrected P-value":{
+       "attribute type":"branch label",
+       "display order":5
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137] 
+      ],
+     "name":"absrel.filter.default"
+    }
+  },
+ "fits":{
+   "Baseline MG94xREV":{
+     "AIC-c":6803.185444374089,
+     "Equilibrium frequencies":      [
+[0.04316598019559856],
+      [0.02311025318699871],
+      [0.04301944730095809],
+      [0.03076165040419492],
+      [0.02634113710121678],
+      [0.01410254892589318],
+      [0.0262517184652893],
+      [0.01877165413793201],
+      [0.0224326960710332],
+      [0.0120100431756541],
+      [0.02235654517917384],
+      [0.01598635664089572],
+      [0.03499157323323325],
+      [0.01873382958448105],
+      [0.03487278949449604],
+      [0.02493627013717763],
+      [0.01881176682264342],
+      [0.01007146582091053],
+      [0.01874790767631261],
+      [0.01340595051615195],
+      [0.01147948747476601],
+      [0.006145901489939382],
+      [0.01144051876558707],
+      [0.008180701073344171],
+      [0.009776185917226898],
+      [0.005233985901085177],
+      [0.009742999300949372],
+      [0.006966866317165473],
+      [0.01524935408482057],
+      [0.008164217104337427],
+      [0.01519758804162357],
+      [0.01086724538911],
+      [0.02714395492826722],
+      [0.01453236247726167],
+      [0.02705181101610292],
+      [0.01934377137521183],
+      [0.01656403109566457],
+      [0.008868070426839519],
+      [0.0165078021993818],
+      [0.011804132132299],
+      [0.01410629593750614],
+      [0.007552245290603618],
+      [0.01405841016340785],
+      [0.01005266050165878],
+      [0.02200366312564108],
+      [0.01178034701333721],
+      [0.02192896864549991],
+      [0.0156806121305607],
+      [0.0114088741075033],
+      [0.01518615109755384],
+      [0.01300386952079493],
+      [0.006962026940532893],
+      [0.01295972608576173],
+      [0.009267031266007199],
+      [0.005929016420027868],
+      [0.01103678992021587],
+      [0.007892009182151015],
+      [0.01727434358296122],
+      [0.009248358360738585],
+      [0.01721570343262164],
+      [0.01231032669368606] 
+      ],
+     "Log Likelihood":-3343.59647453226,
+     "Rate Distributions":{
+       "Per-branch omega":{
+         "2.5%":0.001866179776935441,
+         "97.5%":3.686903917515475e-05,
+         "Mean":588235294.2266444,
+         "Median":0.02996995118214696
+        }
+      },
+     "display order":1,
+     "estimated parameters":56
+    },
+   "Full adaptive model":{
+     "AIC-c":6741.562174168016,
+     "Log Likelihood":-3301.998204768086,
+     "Rate Distributions":{
+      },
+     "display order":2,
+     "estimated parameters":66
+    },
+   "Nucleotide GTR":{
+     "AIC-c":8126.584109373297,
+     "Equilibrium frequencies":      [
+[0.339975845410628],
+      [0.1906199677938809],
+      [0.2455716586151369],
+      [0.2238325281803543] 
+      ],
+     "Log Likelihood":-4034.11586999649,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.5029016369099165,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.3401093244951739,
+       "Substitution rate from nucleotide C to nucleotide G":0.541703970784476,
+       "Substitution rate from nucleotide C to nucleotide T":1.457514705257274,
+       "Substitution rate from nucleotide G to nucleotide T":0.3482825581767887
+      },
+     "display order":0,
+     "estimated parameters":29
+    }
+  },
+ "input":{
+   "file name":"/auto/sahara/namib/home/kayleeec/paml/kluyv_w_outgroups/paml_terrdir_3/OG0002517.pal2nal",
+   "number of sequences":12,
+   "number of sites":138,
+   "partition count":1,
+   "trees":{
+     "0":"((((knon,(kaest,ksiam)Node6)Node4,(kwic,((kdob,klact)Node12,kmarx)Node11)Node9)Node3,(ecymb,egoss)Node16)Node2,(lther,lnoth)Node19,scer)"
+    }
+  },
+ "runtime":"2.5.48",
+ "test results":{
+   "P-value threshold":0.05,
+   "positive test results":0,
+   "tested":1
+  },
+ "tested":{
+   "0":{
+     "Node11":"background",
+     "Node12":"background",
+     "Node16":"background",
+     "Node19":"background",
+     "Node2":"background",
+     "Node3":"background",
+     "Node4":"background",
+     "Node6":"background",
+     "Node9":"test",
+     "ecymb":"background",
+     "egoss":"background",
+     "kaest":"background",
+     "kdob":"background",
+     "klact":"background",
+     "kmarx":"background",
+     "knon":"background",
+     "ksiam":"background",
+     "kwic":"background",
+     "lnoth":"background",
+     "lther":"background",
+     "scer":"background"
+    }
+  },
+ "timers":{
+   "Baseline model fitting":{
+     "order":2,
+     "timer":15
+    },
+   "Complexity analysis":{
+     "order":3,
+     "timer":94
+    },
+   "Full adaptive model fitting":{
+     "order":4,
+     "timer":26
+    },
+   "Overall":{
+     "order":0,
+     "timer":136
+    },
+   "Preliminary model fitting":{
+     "order":1,
+     "timer":0
+    },
+   "Testing for selection":{
+     "order":5,
+     "timer":0
+    }
+  }
+}
